@@ -9,19 +9,19 @@ Clone the repo to download it from GitHub. Perhaps onto the Desktop.
 Navigate to the repo using the command line.
 
 ```sh
-cd ~/Desktop/my-first-repo-fall-2025
+cd ~/Desktop/my-first-repo
 ```
 
 Create a virtual environment:
 
 ```sh
-conda create -n my-first-env-fall-2025 python=3.11
+conda create -n my-first-env python=3.11
 ```
 
 Activate the virtual environment:
 
 ```sh
-conda activate my-first-env-fall-2025
+conda activate my-first-env
 ```
 
 Install package dependencies:
