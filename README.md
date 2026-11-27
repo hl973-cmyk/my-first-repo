@@ -85,6 +85,8 @@ export FLASK_APP=web_app
 flask run
 ```
 
+## Make sure to add the gunicorn
+
 ## Testing
 
 Run tests:
