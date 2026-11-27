@@ -2,3 +2,13 @@
 
 pytest
 
+# web app
+flask
+
+# production server
+gunicorn
+
+# stocks:
+pandas
+python-dotenv
+plotly
