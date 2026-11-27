@@ -37,6 +37,9 @@ def determine_winner(u, c):
         # print("TIE GAME")
         return "TIE GAME"
 
+def generate_random_choice():
+    return random.choice(VALID_OPTIONS)
+
 # 4. MAIN CONDITIONAL
 
 if __name__ == "__main__":
