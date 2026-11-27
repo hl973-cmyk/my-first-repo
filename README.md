@@ -37,9 +37,8 @@ The stocks functionality requires an AlphaVantage API key. Obtain a premium Alph
 Create a local ".env" file and store your environment variable in there:
 
 ```sh
-# this is the ".env" file...
 
-ALPHAVANTAGE_API_KEY="______________"
+ALPHAVANTAGE_API_KEY="ZA7MCBB2Y439DIXR"
 
 # also tell flask where our web app is defined:
 FLASK_APP=web_app
