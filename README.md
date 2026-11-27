@@ -38,7 +38,7 @@ Create a local ".env" file and store your environment variable in there:
 
 ```sh
 
-ALPHAVANTAGE_API_KEY="IGYFE57M3SORQ8J8"
+ALPHAVANTAGE_API_KEY="--------"
 
 # also tell flask where our web app is defined:
 FLASK_APP=web_app
